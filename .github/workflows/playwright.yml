@@ -9,6 +9,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install
+      - run: npm install -D @playwright/test
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test
